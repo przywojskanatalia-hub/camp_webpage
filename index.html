@@ -1,23 +1,36 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GitHub Pages Test</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f4f6ef" />
+  <title>Dookoła Koła — Koło Naukowe</title>
+  <meta name="description" content="Wydarzenia, pomysły i projekty studenckiego koła naukowego Dookoła Koła." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/header.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/calendar.css" />
+  <link rel="stylesheet" href="css/gallery.css" />
+  <link rel="stylesheet" href="css/blog.css" />
+  <link rel="stylesheet" href="css/suggestion.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
 </head>
 <body>
+  <div data-fragment="html/header.html"></div>
 
-    <div class="container">
-        <h1>🚀 GitHub Pages działa!</h1>
-        <p>Jeśli widzisz tę stronę, deploy zakończył się sukcesem.</p>
-        <p id="date"></p>
-    </div>
+  <main id="page-content">
+    <div data-fragment="html/hero.html"></div>
+    <div data-fragment="html/calendar.html"></div>
+    <div data-fragment="html/gallery.html"></div>
+    <div data-fragment="html/blog.html"></div>
+    <div data-fragment="html/suggestion.html"></div>
+  </main>
 
-    <script>
-        document.getElementById("date").textContent =
-            "Aktualna data: " + new Date().toLocaleString("pl-PL");
-    </script>
+  <div data-fragment="html/footer.html"></div>
 
+  <script type="module" src="js/app.js"></script>
 </body>
 </html>
