@@ -1,6 +1,6 @@
 body {
-    font-family: Arial, sans-serif;
-    background: #d9f2ff;
+    font-family: Courier New, monospace;
+    background: #addeff;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -10,7 +10,7 @@ body {
 
 .container {
     text-align: center;
-    background: white;
+    background: pink;
     padding: 40px;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.1);
